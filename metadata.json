@@ -1,0 +1,6 @@
+{
+  "name": "Ether Chat AI",
+  "description": "A sophisticated, glassmorphic AI companion featuring persistent conversation history, fluid animations, and high-intelligence responses powered by Gemini.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["AI Chat", "Persistent History", "Voice Interaction"]
+}
